@@ -14,7 +14,7 @@
 * Vue will again be used for the use of this user interface
  
 # Database Design
-INSERT PHOTO HERE
+ 
 
 # DDL
 * Since we are using the Augur project database system. There is no need to create new database tables. Ghtorrent and Facade (Facade more specifically) should have all the information necessary for us to accomplish our goals.
@@ -24,9 +24,10 @@ INSERT PHOTO HERE
 2. Changing TableView.vue, this will take in the time parameters and show the data that fits inside these time parameters (this is for the first use case)
 
 # Model Files (Database Access)
-
+ augur/datasources/facade/routes.py
+ augur/datasources/facade/facade.py
 # Controller Files (API or other)
-router.js
+ router.js
 # Describe languages you need to use, and any gaps in skills on your team
 1. JavaScript
 2. Python
