@@ -14,7 +14,7 @@
 * Vue will again be used for the use of this user interface
  
 # Database Design
- 
+ ![](https://drive.google.com/open?id=1MBSPkcZD8bQAwBwBsPIr5339OKtymU8e)
 
 # DDL
 * Since we are using the Augur project database system. There is no need to create new database tables. Ghtorrent and Facade (Facade more specifically) should have all the information necessary for us to accomplish our goals.
