@@ -94,4 +94,7 @@ Database is not being effected with this use case.
 
 TimeParameters.vue
 
+2.Use Case 2: Compare Different Repos
+
+3.Use Case 3: Compare Repo Time Periods
 
