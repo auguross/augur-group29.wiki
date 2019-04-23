@@ -85,8 +85,7 @@ Interactions/Communications between components: Color.vue is connected to Growth
 ![](https://github.com/computationalmystic/augur-group29/blob/master/mockup.png)
 3.Use Case 3:
 ![](https://github.com/computationalmystic/augur-group29/blob/master/Screen%20Shot%202019-04-22%20at%207.07.19%20PM.png)
-
-
+![](https://github.com/computationalmystic/augur-group29/blob/master/Screen%20Shot%202019-04-22%20at%207.08.36%20PM.png)
 # Coding
 1.Use Case 1: Time Parameters
 
