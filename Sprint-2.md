@@ -92,7 +92,7 @@ Files Edited: GrowthMaturityDeclineCard.vue and ExperimentalCard.vue
 
 Database is not being effected with this use case.
 
-TimeParameters.vue
+TimeParameters.vue (not up to date, have event handlers for buttons)
 
 [TimeParameters.vue](https://github.com/computationalmystic/augur-group29/blob/master/frontend/app/components/TimeParameters.vue)
 
