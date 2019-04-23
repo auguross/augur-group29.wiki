@@ -50,7 +50,7 @@ Plans for next week
 * Vue will again be used for the use of this user interface
 
 # ERD
-![](augur-group29/ERD.jpg)
+![](https://github.com/computationalmystic/augur-group29/blob/master/ERD.jpg)
 # Design Doc
 Necessities for the whole system to work:
 
