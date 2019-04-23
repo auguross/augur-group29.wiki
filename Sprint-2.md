@@ -82,7 +82,7 @@ Interactions/Communications between components: Color.vue is connected to Growth
 1.Use Case 1:
 
 2.Use Case 2:
-
+![](https://github.com/computationalmystic/augur-group29/blob/master/mockup.png)
 3.Use Case 3:
 
 # Coding
