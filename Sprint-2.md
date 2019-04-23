@@ -50,7 +50,7 @@ Plans for next week
 * Vue will again be used for the use of this user interface
 
 # ERD
-![](ERD.jpg)
+
 # Design Doc
 Necessities for the whole system to work:
 
@@ -78,5 +78,20 @@ Datasource: The primary datasource will be the facade and ghtorrent
 
 Interactions/Communications between components: Color.vue is connected to GrowthMaturityDeclineCard.vue. It will only be put in there until we actually get the functionality to work. The eventhandler will, similar to Use Case 2, switch the group 29 div into a new search bar div.
 
+# Mock Up Design
+1.Use Case 1:
+
+2.Use Case 2:
+
+3.Use Case 3:
+
+# Coding
+1.Use Case 1: Time Parameters
+
+Files Edited: GrowthMaturityDeclineCard.vue and ExperimentalCard.vue
+
+Database is not being effected with this use case.
+
+TimeParameters.vue
 
 
