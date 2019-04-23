@@ -94,7 +94,7 @@ Database is not being effected with this use case.
 
 TimeParameters.vue
 
-![](https://github.com/computationalmystic/augur-group29/blob/master/frontend/app/components/TimeParameters.vue)
+[TimeParameters.vue](https://github.com/computationalmystic/augur-group29/blob/master/frontend/app/components/TimeParameters.vue)
 
 2.Use Case 2: Compare Different Repos
 
