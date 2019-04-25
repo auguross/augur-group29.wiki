@@ -99,5 +99,7 @@ TimeParameters.vue (not up to date, have event handlers for buttons)
 
 2.Use Case 2: Compare Different Repos
 
+[CompareRepos.vue](https://github.com/computationalmystic/augur-group29/blob/master/frontend/app/components/CompareRepos.vue)
+
 3.Use Case 3: Compare Repo Time Periods
 
