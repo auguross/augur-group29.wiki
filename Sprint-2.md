@@ -101,6 +101,8 @@ TimeParameters.vue (not up to date, have event handlers for buttons)
 
 [CompareRepos.vue](https://github.com/computationalmystic/augur-group29/blob/master/frontend/app/components/CompareRepos.vue)
 
+[RepoSearchBar.vue](https://github.com/computationalmystic/augur-group29/blob/master/frontend/app/components/RepoSearchBar.vue)
+
 3.Use Case 3: Compare Repo Time Periods
 
-[RepoSearchBar.vue](https://github.com/computationalmystic/augur-group29/blob/master/frontend/app/components/RepoSearchBar.vue)
+
