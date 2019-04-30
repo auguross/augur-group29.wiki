@@ -31,6 +31,11 @@ Plans for next week
 * Imported the Color.vue file and added the button that it contains
 * Attempted to create a request for the information (failed and restarted)
 
+Issues I ran into
+*Issues with trying to run Vagrant (eventually I just used vim).
+*Did not know how to use event handlers.
+*Was having trouble setting up my javascript functions.
+
 # General Design
 ### Functional Requirements
 1.Time Parameters
