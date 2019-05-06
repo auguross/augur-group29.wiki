@@ -5,3 +5,5 @@ We did not create any new files
 Color.vue
 RepoSearchBar.vue
 TimeParameters.vue
+
+[Developer Instructions](https://github.com/computationalmystic/augur-group29/blob/master/DeveloperInstructions.md)
